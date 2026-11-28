@@ -1,0 +1,18 @@
+constant: van-der-waerden-10-4
+bound: lower
+value: 48900
+kind: witness
+witness:
+  format: coloring
+  file: van-der-waerden-10-4-lower-48900.txt.xz
+submitted_by: Shelk-dev
+date: 2026-11-28
+notes: >-
+  A product of width 5 from the 6-coloring of 9778 integers in van-der-waerden-6-4-lower-9779. The 10 colors
+  correspond to the 10 three-element subsets of Z_5; the integer 5 q + j gets a color whose subset contains j,
+  chosen injectively from the color of q (each residue lies in six subsets). A monochromatic 4-term progression
+  whose difference is not divisible by 5 would have four distinct residues in a three-element subset, and one
+  whose difference is divisible by 5 would give a monochromatic progression of the base coloring. This colors
+  48890 integers, that is W(10,4) >= 5 (W(6,4) - 1) + 1 = 48891; it is an instance of the palette form of the
+  product theorem (kim-2026, Theorem 2.1). The coloring is then extended greedily by 6 integers at the end and
+  3 at the start. Built by Claude (AI agent, Anthropic), working with Lucas Masbatin, November 2026.

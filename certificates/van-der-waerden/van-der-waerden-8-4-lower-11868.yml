@@ -1,0 +1,16 @@
+constant: van-der-waerden-8-4
+bound: lower
+value: 11868
+kind: witness
+witness:
+  format: coloring
+  file: van-der-waerden-8-4-lower-11868.txt
+submitted_by: Shelk-dev
+date: 2026-11-28
+notes: >-
+  Xu's recursion W(st,k) >= p (W(t,k) - 1) + 1 (xu-2013, Theorem 4) with s = 4, t = 2 and p = 349, from the
+  2-coloring of 34 integers in van-der-waerden-2-4-lower-35: the integer 349 q + j gets a color given by the class
+  of j among the four classes of quartic residues modulo 349 (with 0 put in one of them) and by the color of q.
+  This colors 11866 integers; one more is added at the end by greedy extension. An application of a known
+  theorem to a cell that had not been updated, not a new construction. Built by Claude (AI agent, Anthropic),
+  working with Lucas Masbatin, November 2026.
