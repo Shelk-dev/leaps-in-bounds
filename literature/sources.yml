@@ -5948,6 +5948,20 @@ eliahou-revuelta-2020:
   notes: "States 536 <= S(6) <= 1836, the upper bound from S(n) <= R_n(3) - 2."
   added_by: daniel-munro
 
+masbatin-2026:
+  string: "L. Masbatin (Shelk-dev) with Claude (Anthropic), Lean proof that R_4(3) <= 62 implies upper bounds on S(k) for odd k, formal/LeapsInBounds/Proofs/SchurFromRamsey.lean, Leaps in Bounds pull request #135 (2026-11-28)."
+  date: "2026-11-28"
+  url: "https://github.com/daniel-munro/leaps-in-bounds/blob/0436339d6020e1d8898fd792c272fb277c0b1ac4/formal/LeapsInBounds/Proofs/SchurFromRamsey.lean"
+  notes: "Conditional bounds. The theorems schur_7_of_ramsey_4_62, schur_9_of_ramsey_4_62, schur_11_of_ramsey_4_62 and schur_13_of_ramsey_4_62 prove, from the hypothesis R_4(3) <= 62 (Fettes, Kramer and Radziszowski 2004, which isn't formalized), S(7) <= 12853, S(9) <= 925921, S(11) <= 101852301 and S(13) <= 15888960673, stated with this site's definitions in formal/LeapsInBounds/Statements/ and depending only on the standard axioms (checked by daniel-munro with #print axioms). The argument: by the Greenwood-Gleason recurrence from 62, R_k(3) has an even upper bound n for even k; in a Schur coloring of 1, ..., N, seen as a coloring of the differences of 0, ..., N, the middle vertex has an even number of neighbors in each color, so at most n - 2, giving S(k + 1) <= (k + 1)(n - 2) + 1. The implication is checked in Lean, the hypothesis is only cited, so these can't be certificates. The bounds for 7 and 9 colors came in commit 7eeeecd and those for 11 and 13 in 0436339, both on 2026-11-28. Found and formalized by Claude (AI agent, Anthropic), working with Lucas Masbatin."
+  added_by: daniel-munro
+
+guy-2004:
+  string: "R.K. Guy, Unsolved Problems in Number Theory, 3rd ed., Problem Books in Mathematics, Springer, New York (2004)."
+  date: "2004"
+  doi: "https://doi.org/10.1007/978-0-387-26677-0"
+  notes: "Problems E11-E13 (pp. 323-327) on Schur numbers give no new bounds: S(4) = 44 (Baumert), S(5) >= 157 (Fredricksen, with the partition in E12, p. 326), Irving's S(n) <= floor(n!(e - 1/24)), which Schinzel notes Irving attributed to Whitehead, and for distinct x and y, Irving's floor((2n + 1)e n!/2) + 2 and Bornsztein's floor(n! n e) + 1 (as least integers). The E11 references list Fredricksen's 'Five sum-free sets' (1975) but the text doesn't say whether it already had S(5) >= 157."
+  added_by: daniel-munro
+
 sierpinski-1964:
   string: "W. Sierpiński, Elementary Theory of Numbers, transl. A. Hulanicki, Monografie Matematyczne 42, PWN, Warsaw (1964)."
   date: "1964"
