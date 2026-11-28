@@ -5105,7 +5105,7 @@ dransfield-marek-truszczynski-2003:
 landman-robertson-2004:
   string: "B.M. Landman and A. Robertson, Ramsey Theory on the Integers, Student Mathematical Library 24, American Mathematical Society (2004)."
   date: "2004"
-  notes: "Table 2.2 (p. 38) gives lower bounds for W(r,k), r <= 5, k <= 7, all cited to Rabung 1979 (its [210]) and mostly as Rabung's 'W > n' read as 'W >= n'. Its W(3,5) >= 1210 doesn't match Rabung's W(3,5) > 965 and has no other source, so it's taken as an error (Herwig et al. 2007 call it untraceable) and isn't recorded."
+  notes: "Table 2.2 (p. 38) gives lower bounds for W(r,k), r <= 5, k <= 7, all cited to Rabung 1979 (its [210]) and mostly as Rabung's 'W > n' read as 'W >= n'. Its W(3,5) >= 1210 doesn't match Rabung's W(3,5) > 965 and has no other source, so it's taken as an error (Herwig et al. 2007 call it untraceable) and isn't recorded. Chapter 8 (Schur numbers, read in the full scan at https://www.cs.umd.edu/~gasarch/COURSES/752/S22/RTI-LR.pdf): Theorem 8.8 (p. 204) gives s(r) <= 3r! - 1, so S(r) <= 3r! - 2, weaker than Schur's; Theorems 8.25 and 8.26 (pp. 217-218) give the strict Schur number ŝ(r) <= 2^(3r! - 1) and ŝ(r) <= [r! r e] + 1, so WS(r) <= floor(r! r e), credited to Bornsztein 2002 (p. 222) as the best known. No new bounds for these families."
   added_by: daniel-munro
 
 landman-robertson-2014:
@@ -5946,6 +5946,27 @@ eliahou-revuelta-2020:
   url: "https://arxiv.org/abs/2006.01502"
   doi: "https://doi.org/10.1016/j.disc.2021.112332"
   notes: "States 536 <= S(6) <= 1836, the upper bound from S(n) <= R_n(3) - 2."
+  added_by: daniel-munro
+
+sierpinski-1964:
+  string: "W. Sierpiński, Elementary Theory of Numbers, transl. A. Hulanicki, Monografie Matematyczne 42, PWN, Warsaw (1964)."
+  date: "1964"
+  url: "https://eudml.org/doc/219306"
+  notes: "Chapter XII, section 4 (pp. 407-411). Corollary 1 of Theorem 2 (p. 409): if n >= 2^[ek!], every partition of 1, ..., n into k classes has a class containing two different numbers and their sum, so WS(k) <= 2^[ek!] - 1 (65535, 2^65 - 1 and 2^326 - 1 for k = 3, 4 and 5, evaluated here); the theorem has no attribution beyond Schur's lemma. p. 409 also gives Schur's S(k) <= [ek!] - 1. p. 410 credits n(3) >= 24 (WS(3) >= 23) to T. Kaczmarczyk, undated, and says G.W. Walker announced n(3) = 24, n(4) = 67 and n(5) = 197 without proof; a remark credits A. Mąkowski with n(k+1) >= 2n(k) + k(k+1)/2 + 1. The preface (May 1963) says the book is based on Sierpiński's Teoria Liczb, Part II (Warsaw 1959), which wasn't read and may state the bound first. Read through the chapter PDFs listed on EuDML (Wayback copies of mon4212.pdf and mon4214.pdf)."
+  added_by: daniel-munro
+
+ahmed-boza-revuelta-sanz-2023:
+  string: "T. Ahmed, L. Boza, M.P. Revuelta and M.I. Sanz, Exact values and lower bounds on the n-color weak Schur numbers for n = 2, 3, The Ramanujan Journal 62 (2023) 347-363."
+  date: "2023-08-23"
+  doi: "https://doi.org/10.1007/s11139-023-00760-y"
+  notes: "Received 2019-08-26; published online 2023-08-23. Its new results are for the weak Schur numbers WS_k(n) of x_1 + ... + x_k = x_{k+1} with k >= 3 summands (such as WS_3(3) = 94 and WS_4(3) = 259), not the classical WS(n), which is its WS_2(n) - 1. For WS_2 it only cites earlier results: Walker's and Blanchard, Harary and Reis's values, Eliahou et al.'s lower bounds, Bornsztein's WS_2(n) <= [n! n e] + 1, Irving's general upper bound, and Sierpiński's (1959) lower bound 1 + 315^((n-1)/5) <= WS_2(n). Read through the Springer HTML page (text and theorem statements; the table contents weren't read)."
+  added_by: daniel-munro
+
+gaiser-2026:
+  string: "C. Gaiser, Restricted generalized Schur numbers, arXiv:2608.08789 (2026)."
+  date: "2026-08-09"
+  url: "https://arxiv.org/abs/2608.08789"
+  notes: "About two- and three-color Schur numbers S_r(k; l) for x_1 + ... + x_k = x_{k+1} with exactly l + 1 distinct integers; it gives no bounds on the classical S(k), WS(k) or R_k(3). Its only weak Schur value is the cited WS(2) = 8 (as S_2(2; 2) = 9, from Ahmed, Boza, Revuelta and Sanz 2023, p. 349)."
   added_by: daniel-munro
 
 bornsztein-2002:
