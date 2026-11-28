@@ -60,12 +60,19 @@ Without hypothesis, from the bounds of `MulticolorRamseyRecurrence`: `S(2) ≤ 4
 and `S(3) ≤ 13` (the exact values), `S(4) ≤ 64`, `S(5) ≤ 321`, `S(6) ≤ 1956`,
 `S(7) ≤ 13693`, `S(8) ≤ 109600` and `S(9) ≤ 986401`.
 
-Under the hypothesis `R_4(3) ≤ 62`: `R_5(3) ≤ 307`, `R_6(3) ≤ 1838`,
-`R_7(3) ≤ 12861`, `R_8(3) ≤ 102882` and `R_9(3) ≤ 925931` by the
-Greenwood–Gleason recurrence, then `S(5) ≤ 301`, `S(6) ≤ 1836`, `S(7) ≤ 12853`,
-`S(8) ≤ 102880` and `S(9) ≤ 925921`. The bounds on `R_4(3)`, `R_6(3)` and
-`R_8(3)` are even, so the central vertex gives the bounds for 5, 7 and 9 colors;
-the classical bound gives `12859` and `925929` for 7 and 9 colors.
+Under the hypothesis `R_4(3) ≤ 62`, the Greenwood–Gleason recurrence gives
+`R_5(3) ≤ 307`, `R_6(3) ≤ 1838`, `R_7(3) ≤ 12861`, `R_8(3) ≤ 102882`,
+`R_9(3) ≤ 925931`, `R_10(3) ≤ 9259302`, `R_11(3) ≤ 101852313` and
+`R_12(3) ≤ 1222227746`. Then `S(5) ≤ 301`, `S(6) ≤ 1836`, `S(7) ≤ 12853`,
+`S(8) ≤ 102880`, `S(9) ≤ 925921`, `S(10) ≤ 9259300`, `S(11) ≤ 101852301`,
+`S(12) ≤ 1222227744` and `S(13) ≤ 15888960673`.
+
+The recurrence `k * (n - 1) + 2` gives an even bound on `R_k(3)` for every even
+`k`, so the central vertex applies for every odd number of colors. It gives the
+bounds for 5, 7, 9, 11 and 13 colors, where the classical bound gives `305`,
+`12859`, `925929`, `101852311` and `15888960685`: the gain is `k`, that is 4, 6,
+8, 10 and 12. For an even number of colors the bound on `R_k(3)` is odd and the
+parity argument gains nothing.
 -/
 
 @[expose] public section
@@ -295,6 +302,21 @@ theorem ramsey_9_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
     MulticolorRamsey.UpperBound 9 925931 :=
   MulticolorRamseyRecurrence.step (r := 8) (by decide) (ramsey_8_of_ramsey_4_62 h) (by decide)
 
+/-- If `R_4(3) ≤ 62`, then `R_10(3) ≤ 9259302`: `10 * 925930 + 2`. -/
+theorem ramsey_10_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
+    MulticolorRamsey.UpperBound 10 9259302 :=
+  MulticolorRamseyRecurrence.step (r := 9) (by decide) (ramsey_9_of_ramsey_4_62 h) (by decide)
+
+/-- If `R_4(3) ≤ 62`, then `R_11(3) ≤ 101852313`: `11 * 9259301 + 2`. -/
+theorem ramsey_11_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
+    MulticolorRamsey.UpperBound 11 101852313 :=
+  MulticolorRamseyRecurrence.step (r := 10) (by decide) (ramsey_10_of_ramsey_4_62 h) (by decide)
+
+/-- If `R_4(3) ≤ 62`, then `R_12(3) ≤ 1222227746`: `12 * 101852312 + 2`. -/
+theorem ramsey_12_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
+    MulticolorRamsey.UpperBound 12 1222227746 :=
+  MulticolorRamseyRecurrence.step (r := 11) (by decide) (ramsey_11_of_ramsey_4_62 h) (by decide)
+
 /-- If `R_4(3) ≤ 62`, then `S(5) ≤ 301`: `62` is even, `5 * 60 + 1`. -/
 theorem schur_5_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
     Schur.UpperBound 5 301 :=
@@ -320,6 +342,30 @@ theorem schur_8_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
 theorem schur_9_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
     Schur.UpperBound 9 925921 :=
   upperBound_of_ramsey_even (k := 8) (by decide) (ramsey_8_of_ramsey_4_62 h) (by decide)
+    (by decide)
+
+/-- If `R_4(3) ≤ 62`, then `S(10) ≤ 9259300`: `10 * 925930`. -/
+theorem schur_10_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
+    Schur.UpperBound 10 9259300 :=
+  upperBound_of_ramsey (k := 9) (by decide) (ramsey_9_of_ramsey_4_62 h) (by decide)
+
+/-- If `R_4(3) ≤ 62`, then `S(11) ≤ 101852301`: `9259302` is even,
+`11 * 9259300 + 1`. The classical bound is `101852311`. -/
+theorem schur_11_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
+    Schur.UpperBound 11 101852301 :=
+  upperBound_of_ramsey_even (k := 10) (by decide) (ramsey_10_of_ramsey_4_62 h) (by decide)
+    (by decide)
+
+/-- If `R_4(3) ≤ 62`, then `S(12) ≤ 1222227744`: `12 * 101852312`. -/
+theorem schur_12_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
+    Schur.UpperBound 12 1222227744 :=
+  upperBound_of_ramsey (k := 11) (by decide) (ramsey_11_of_ramsey_4_62 h) (by decide)
+
+/-- If `R_4(3) ≤ 62`, then `S(13) ≤ 15888960673`: `1222227746` is even,
+`13 * 1222227744 + 1`. The classical bound is `15888960685`. -/
+theorem schur_13_of_ramsey_4_62 (h : MulticolorRamsey.UpperBound 4 62) :
+    Schur.UpperBound 13 15888960673 :=
+  upperBound_of_ramsey_even (k := 12) (by decide) (ramsey_12_of_ramsey_4_62 h) (by decide)
     (by decide)
 
 end LeapsInBounds.Proofs.SchurFromRamsey
