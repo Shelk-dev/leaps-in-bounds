@@ -124,6 +124,7 @@ van-der-waerden:
   - "irsi-tables-2026's W(10,3) > 935 is dated 2026-09-30 from IRSI's own note (irsi-2026-w10-3); no archived copy of the page with > 935 was found."
   - "W(4,6) >= 157349 (monroe-2017, monroe-2022) is 1,132 x 139 + 1, using W(2,6) = 1132 where Xu's theorem uses W(2,6) - 1; Xu's theorem gives 157210, as in monroe-2019. Monroe's code (https://github.com/hmonroe/vdw) only searches Rabung primes, with and without zipping, so it doesn't explain the value, and v7's Table 2 gives no method for it. No construction for 157349 is known here, and W(5,6) >= 786741 depends on it."
   - "Landman and Robertson's 1st edition (2004, Table 2.2) has W(3,5) >= 1210, citing Rabung 1979, which gives only W(3,5) > 965; no source for it was found, so it's taken as an error and not recorded (Herwig et al. 2007 also call it untraceable)."
+  - "Blankenship, Cummings and Taranchuk's 7- to 9-color table (Figure 1, in all arXiv versions) gives W(9,3) > 775, W(7,4) > 9,940 and W(8,4) > 29,334, which their Theorem 2.1 doesn't give and which look like copying errors (see the source's notes). They aren't recorded; if they were, W(8,4) > 29,334 would be well above any construction known here (W(8,4) >= 11868)."
   - "Chvátal 1970 couldn't be obtained; W(2,3), W(2,4) and W(3,3) are credited to it from later citations (Stevens and Shantaram 1978, Beeler and O'Neil 1979), and any lower bounds it gives aren't recorded."
   - "Kouril's 2006 PhD thesis (University of Cincinnati) may be the first source of W(2,6) = 1132, now credited to Kouril and Paul 2008; not read."
 

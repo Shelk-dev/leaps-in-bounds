@@ -1835,6 +1835,7 @@ blankenship-c-t-2018:
   date: "2017-05-26"
   url: "https://arxiv.org/abs/1705.09673"
   doi: "https://doi.org/10.1016/j.ejc.2017.10.007"
+  notes: "Dated by arXiv v1 (2017-05-26). Figure 1 of every arXiv version (v1, v2 of 2017-09-24 and v3 of 2017-10-25) also has a table for 7 to 9 colors: W(7,3) > 225, W(8,3) > 510, W(9,3) > 775, W(7,4) > 9,940, W(8,4) > 29,334 and W(9,4) > 29,334. Theorem 2.1 with p = 3 gives 225, 510 and 29,334 for W(7,3), W(8,3) and W(9,4) (3 x 75, 3 x 170 and 3 x 9,778), but no p <= k gives 775, 9,940 or 29,334 for W(9,3), W(7,4) or W(8,4): with p = 3 they would be 675, 3,141 and 6,762. The 9,940 is Monroe's 2016 value for 8 colors, and the 8-color 29,334 repeats the 9-color one, so these three are taken as errors in the table and aren't recorded. Only W(9,4) > 29,334 is recorded; W(7,3) > 225 and W(8,3) > 510 were already below known bounds."
   added_by: daniel-munro
 
 # Cages
